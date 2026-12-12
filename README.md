@@ -51,8 +51,9 @@
 - [16. Known Limitations and Honest Caveats](#16-known-limitations-and-honest-caveats)
 - [17. Troubleshooting](#17-troubleshooting)
 - [18. Customising the App](#18-customising-the-app)
-- [19. Team](#19-team)
-- [20. License](#20-license)
+- [19. Live Links](#19-live-links)
+- [20. Team](#19-team)
+- [21. License](#20-license)
 
 ---
 
@@ -733,7 +734,14 @@ Everything below is documented behaviour, not a hidden bug:
 
 ---
 
-## 19. Team
+## 19. Live Links
+
+Here are the Live Links of this Project:
+[Documentation](https://zakiuhh.github.io/codearena) // [GitHub Repository](https://github.com/zakiuhh/codearena)
+
+---
+
+## 20. Team
 
 This project was designed and built by our group:
 
@@ -745,7 +753,7 @@ This project was designed and built by our group:
 
 ---
 
-## 20. License
+## 21. License
 
 MIT. See [`LICENSE`](LICENSE).
 

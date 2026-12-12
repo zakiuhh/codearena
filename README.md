@@ -27,10 +27,11 @@
 - [4. Tech Stack](#4-tech-stack)
 - [5. Getting Started](#5-getting-started)
   - [5.1 Prerequisites](#51-prerequisites)
-  - [5.2 Clone and run](#52-clone-and-run)
-  - [5.3 First launch: create the administrator](#53-first-launch-create-the-administrator)
-  - [5.4 Build a Windows installer](#54-build-a-windows-installer)
-  - [5.5 Bundled tools folder (optional)](#55-bundled-tools-folder-optional)
+  - [5.2 Downloads](#52-downloads)
+  - [5.3 Clone and run](#52-clone-and-run)
+  - [5.4 First launch: create the administrator](#53-first-launch-create-the-administrator)
+  - [5.5 Build a Windows installer](#54-build-a-windows-installer)
+  - [5.6 Bundled tools folder (optional)](#55-bundled-tools-folder-optional)
 - [6. How to Use CodeArena](#6-how-to-use-codearena)
   - [6.1 Student guide](#61-student-guide)
   - [6.2 Administrator guide](#62-administrator-guide)
@@ -165,7 +166,13 @@ You only need the toolchains for the languages you want to use. If one is missin
 
 > The in-app help screen mentions installing a full JDK 27 if the bundled one is not enough. Check the project's `pom.xml` for the exact Java and JavaFX versions the project is configured for.
 
-### 5.2 Clone and run
+### 5.2 Downloads
+
+Download the Windows Installer Directly by two Ways:
+- Download it from [Releases](https://github.com/zakiuhh/codearena/releases/)
+- Download it directly from [here](https://github.com/zakiuhh/codearena/releases/download/v1.0.0/CodeArena-Win-x86_x64-Setup.exe)
+
+### 5.3 Clone and run
 
 ```bash
 git clone https://github.com/zakiuhh/codearena.git
@@ -185,7 +192,7 @@ On the first run, `problems.csv`, `submissions.csv`, and `feedback.csv` are crea
 
 > **Why is there a `CodeArenaLauncher` class?** Some JDK and JavaFX combinations complain about "missing JavaFX runtime components" when the class that extends `Application` is also the class named on the command line. `CodeArenaLauncher` is a tiny non-JavaFX class whose only job is to call `CodeArenaApp.main(args)`.
 
-### 5.3 First launch: create the administrator
+### 5.4 First launch: create the administrator
 
 A fresh install has **no admin account and no default password**. The first screen you see is **"Create the administrator account"**, and you cannot switch to Login or Register until it is done.
 
@@ -199,7 +206,7 @@ After that, students can register themselves from the login screen (username rul
 
 To reset the app to first-run state, **delete `users.csv`**. Do **not** create an empty one: an existing file with no valid users is treated as corruption and the app refuses to start (see [Troubleshooting](#17-troubleshooting)).
 
-### 5.4 Build a Windows installer
+### 5.5 Build a Windows installer
 
 The packaged build uses `jpackage` (with the WiX Toolset on Windows) and produces:
 
@@ -220,7 +227,7 @@ The packaged launcher passes `-Dcodearena.packaged=true`. That one property swit
 
 On the first packaged launch the default problem bank is copied from the bundled resource `/default-data/problems.csv`. Users, submissions, and feedback always start empty. Two Windows users on the same PC get separate progress.
 
-### 5.5 Bundled tools folder (optional)
+### 5.6 Bundled tools folder (optional)
 
 If compilers are not on the system `PATH`, you can drop them into a local tools folder and the app will find them:
 

@@ -1,0 +1,8 @@
+com.codearena.app
+com.codearena.exception
+com.codearena.model
+com.codearena.service
+com.codearena.ui
+com.codearena.ui.components
+com.codearena.ui.views
+com.codearena.util

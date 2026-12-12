@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"com.codearena.app"},{"l":"com.codearena.exception"},{"l":"com.codearena.model"},{"l":"com.codearena.service"},{"l":"com.codearena.ui"},{"l":"com.codearena.ui.components"},{"l":"com.codearena.ui.views"},{"l":"com.codearena.util"}];updateSearchResults();

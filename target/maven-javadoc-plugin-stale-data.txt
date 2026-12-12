@@ -1,0 +1,61 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-classpath
+'C:/Users/Zaki/.m2/repository/org/openjfx/javafx-controls/27.0.1.1/javafx-controls-27.0.1.1.jar;C:/Users/Zaki/.m2/repository/org/openjfx/javafx-controls/27.0.1.1/javafx-controls-27.0.1.1-win.jar;C:/Users/Zaki/.m2/repository/org/openjfx/javafx-graphics/27.0.1.1/javafx-graphics-27.0.1.1.jar;C:/Users/Zaki/.m2/repository/org/openjfx/javafx-graphics/27.0.1.1/javafx-graphics-27.0.1.1-win.jar;C:/Users/Zaki/.m2/repository/org/openjfx/javafx-base/27.0.1.1/javafx-base-27.0.1.1.jar;C:/Users/Zaki/.m2/repository/org/openjfx/javafx-base/27.0.1.1/javafx-base-27.0.1.1-win.jar'
+-encoding
+'UTF-8'
+-protected
+--release
+27
+-sourcepath
+'P:/Degree/Semester 2/OOP/OOP FA26 CS/Sem Proj/CodeArena/CodeArrena/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'P:/Degree/Semester 2/OOP/OOP FA26 CS/Sem Proj/CodeArena/CodeArrena/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-Xdoclint:none
+-doctitle
+'CodeArena Desktop 1.0.0 API'
+-use
+-version
+-windowtitle
+'CodeArena Desktop 1.0.0 API'
+com.codearena.app
+com.codearena.exception
+com.codearena.model
+com.codearena.service
+com.codearena.ui.components
+com.codearena.ui
+com.codearena.ui.views
+com.codearena.util
+C:\Users\Zaki\.m2\repository\org\openjfx\javafx-controls\27.0.1.1\javafx-controls-27.0.1.1.jar = 1794942336000
+C:\Users\Zaki\.m2\repository\org\openjfx\javafx-controls\27.0.1.1\javafx-controls-27.0.1.1-win.jar = 1794942337000
+C:\Users\Zaki\.m2\repository\org\openjfx\javafx-graphics\27.0.1.1\javafx-graphics-27.0.1.1.jar = 1794942337000
+C:\Users\Zaki\.m2\repository\org\openjfx\javafx-graphics\27.0.1.1\javafx-graphics-27.0.1.1-win.jar = 1794942337000
+C:\Users\Zaki\.m2\repository\org\openjfx\javafx-base\27.0.1.1\javafx-base-27.0.1.1.jar = 1794942336000
+C:\Users\Zaki\.m2\repository\org\openjfx\javafx-base\27.0.1.1\javafx-base-27.0.1.1-win.jar = 1794942337000
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\src\main\java = 1797086442439
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\allclasses-index.html = 1797096300721
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\allpackages-index.html = 1797096300788
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\constant-values.html = 1797096297290
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\element-list = 1797096296279
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\help-doc.html = 1797096301476
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\index-all.html = 1797096301389
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\index.html = 1797096300171
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\member-search-index.js = 1797096300852
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\module-search-index.js = 1797096300824
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\overview-summary.html = 1797096301425
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\overview-tree.html = 1797096300148
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\package-search-index.js = 1797096300832
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\search.html = 1797096301409
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\serialized-form.html = 1797096297427
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\tag-search-index.js = 1797096300927
+P:\Degree\Semester 2\OOP\OOP FA26 CS\Sem Proj\CodeArena\CodeArrena\target\reports\apidocs\type-search-index.js = 1797096300839
